@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-elb-listener-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-aws-elb-listener-policies/issues/15)) ([7cedfe4](https://github.com/compliance-framework/plugin-aws-elb-listener-policies/commit/7cedfe48a22e6f1f6c1e0e8693d4cd3030616420))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-elb-listener-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
